@@ -1,4 +1,3 @@
-# 💫 About Me:
 # Hi there, I'm Mohammad Shahbaaz Shaikh 👋
 
 🎓 Electronics & Communication Engineering Graduate (2026)  
