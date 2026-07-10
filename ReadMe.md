@@ -1,7 +1,7 @@
 # 💫 About Me:
 # Hi there, I'm Mohammad Shahbaaz Shaikh 👋
 
-🎓 Electronics & Communication Engineering Graduate (2026)  
+##🎓 Electronics & Communication Engineering Graduate (2026)  
 🤖 Passionate about Artificial Intelligence, Machine Learning, Data Science & Embedded Systems  
 🚀 Building intelligent solutions that bridge AI with real-world hardware  
 💡 Interested in solving practical engineering problems through software and automation<br>   
