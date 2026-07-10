@@ -1,6 +1,37 @@
 # 💫 About Me:
-Hi, I'm Mohammad Shahbaaz Shaikh<br>🔭 I’m currently working on NLP and Computer vision projects<br>👯 I’m looking to collaborate on AI & ML related technologies<br>🌱 I’m improving and trynna utilize my skills in solving real-world problems<br>⚡ I'm Self-dependent but I do not hesitate to seek help whenever or wherever I get stuck.<br>     :)
+# Hi there, I'm Mohammad Shahbaaz Shaikh 👋
 
+🎓 Electronics & Communication Engineering Graduate (2026)  
+🤖 Passionate about Artificial Intelligence, Machine Learning, Data Science & Embedded Systems  
+🚀 Building intelligent solutions that bridge AI with real-world hardware  
+💡 Interested in solving practical engineering problems through software and automation<br>   
+:)
+
+## 💡 Interests
+
+✨ Artificial Intelligence
+📈 Machine Learning
+📊 Data Science
+🔬 Computer Vision
+🌐 IoT & Embedded Systems
+⚡ Edge AI
+☁️ Cloud Integration
+---
+
+## 🎯 Career Goal
+
+To build intelligent software that seamlessly integrates AI with embedded systems, creating scalable, efficient, and impactful real-world solutions.
+---
+## 🌱 Currently Learning
+
+🧠 Deep Learning  
+⚙️ MLOps  
+🤖 Edge AI & TinyML  
+🐳 Docker  
+⚡ FastAPI  
+🏗️ System Design  
+📚 Data Structures & Algorithms
+---
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mohammad-shahbaaz-shaikh-2725192b7 ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shahbaazshaikh.work@gmail.com) 
