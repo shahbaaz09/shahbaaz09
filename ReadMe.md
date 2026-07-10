@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I am Mohammad Shahbaaz Shaikh<br>🔭 I’m currently working on NLP and Computer vision projects<br>👯 I’m looking to collaborate on AI & ML related technologies<br>🌱 I’m improving and trynna utilize my skills in solving real-world problems<br>⚡ Fun fact, I am Self-dependent but I do not hesitate to seek help whenever or wherever I get stuck.<br>     :)
+Hi, I am Mohammad Shahbaaz Shaikh<br>🔭 I’m currently working on NLP and Computer vision projects<br>👯 I’m looking to collaborate on AI & ML related technologies<br>🌱 I’m improving and trynna utilize my skills in solving real-world problems<br>⚡ I am Self-dependent but I do not hesitate to seek help whenever or wherever I get stuck.<br>     :)
 
 
 ## 🌐 Socials:
