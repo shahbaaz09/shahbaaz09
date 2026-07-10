@@ -12,13 +12,8 @@ Hi, I am Mohammad Shahbaaz Shaikh<br>🔭 I’m currently working on NLP and Com
 ![](https://streak-stats.demolab.com/?user=shahbaaz09&theme=blueberry&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=shahbaaz09&theme=blueberry&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shahbaaz09&theme=cobalt&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://komarev.com/ghpvc/?username=shahbaaz09&icon=2&color=9)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
